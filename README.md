@@ -1,4 +1,4 @@
-# OnlyFrnz CRM
+# CRM
 
 > A modern, full-stack lead management system built for real estate professionals to capture, track, and convert leads efficiently.
 
